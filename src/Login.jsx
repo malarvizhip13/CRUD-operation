@@ -1,5 +1,7 @@
+
+import "./Style/Login.css";
 import React, { useState } from "react";
-import "./Styles/Login.css";
+
 import { Link, useNavigate } from "react-router-dom";
 import { supabase } from "./supabase.js";
 

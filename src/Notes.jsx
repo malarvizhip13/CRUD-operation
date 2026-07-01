@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { supabase } from "./supabase";
-import "./Styles/Notes.css";
+import "./Style/Notes.css";
 
 import Logout from "./Logout.jsx"
 function Notes() {
@@ -131,12 +131,12 @@ if (error) {
           </button>
 
           <hr />
-          <Logout/>
+          
         </div>
       ))
     )}
 
-   
+   <Logout/>
     </div>
   );
 }

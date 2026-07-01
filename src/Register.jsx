@@ -1,8 +1,8 @@
-import "./Styles/Register.css";
+import "./Style/Register.css";
 import Login from './Login.jsx'
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
-import { supabase } from "./Supabase.js";
+import { supabase } from "./supabase.js";
  import { Link } from "react-router-dom";
 
 function Register() {
